@@ -10,7 +10,7 @@ Implementação em Flutter das telas do protótipo **Adoteme**, um app que conec
 
 - **Protótipo original (Figma):** https://www.figma.com/design/cBK0lnEhJfxNLUaupqb5mv/adotepet
 - **Site do trabalho anterior (UI/UX):** https://github.com/jenichagas/adoteme-uiux
-- **Vídeo de apresentação:** [link a adicionar]
+- **Vídeo de apresentação:** https://youtu.be/UEocWrPNHvw
 
 ## Telas implementadas
 
